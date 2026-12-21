@@ -10,6 +10,6 @@ categories: [stickning]
 ---
 Mitt första virkade 🧶 gossedjur, Flodhäst! Jag blev mycket nöjd med resultatet😊
 
-![](/assets/img/portfolio/hippoDoll/hippoDoll1.jpg)
+![](/assets/img/portfolio/hippoDoll/hippoDoll1.png)
 
-![](/assets/img/portfolio/hippoDoll/hippoDoll2.jpg)
+![](/assets/img/portfolio/hippoDoll/hippoDoll2.png)
