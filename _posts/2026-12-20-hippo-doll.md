@@ -4,8 +4,6 @@ title: Flodhästdocka
 #color: rgb(250, 50, 50)
 feature-img: "assets/img/portfolio/hippoDoll/thumb2.jpg"
 thumbnail: "assets/img/portfolio/hippoDoll/thumb2.jpg"
-tags: [leksaker]
-categories: [stickning]
 ---
 <p align="center"><img src="/assets/img/portfolio/hippoDoll/HippoWave.gif"></p>
 
