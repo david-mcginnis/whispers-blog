@@ -7,7 +7,7 @@ thumbnail: "assets/img/portfolio/purpleBear/purpleBear.png"
 tags: [leksaker]
 categories: [stickning]
 ---
-
-Virkad fantasi nalle i mjukt velour garn
-
-![](/assets/img/portfolio/purpleBear/purpleBear.png)
+<p align="center"><img src="/assets/img/portfolio/purpleBear/purpleBearWave.gif"></p>
+<p align="center">Virkad fantasi nalle i mjukt velour garn</p>
+<p align="center"><img src="/assets/img/portfolio/purpleBear/purpleBear.png"></p>
+<p align="center"><img src="/assets/img/portfolio/purpleBear/purpleBearOrig.jpg"></p>
